@@ -11,7 +11,7 @@ If you have questions, [open a discussion](https://github.com/maybe-finance/mayb
 
 To get started as a contributor, read the following in order:
 
-1. [Read our Vision](/vision)
+1. [Read our Vision](https://github.com/maybe-finance/maybe/wiki/vision)
 2. [Read our "Contributing Effectively" guide](https://github.com/maybe-finance/maybe/wiki/How-to-Contribute-Effectively-to-this-Project)
 3. [Read our Contributor Rules and Instructions](https://github.com/maybe-finance/maybe/blob/main/CONTRIBUTING.md)
 
