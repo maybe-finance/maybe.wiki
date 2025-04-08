@@ -6,26 +6,25 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 
 ## In Progress
 
-- AI assistant
-- Investment portfolios
 - Transaction rules engine
+- Design system update
 
 ## Up next
 
-- Recurring/future transactions
-- Additional bulk editing tools
+- User-specific views within Family
 
 ## Planned
 
-- User-specific views within Family
+- Recurring/future transactions
+- Additional bulk editing tools
 - Global search
 - Dark / light mode
 - Demo mode
 - I18n translations to the app
-- Design system update
 - Crypto integrations
 - Custom views & widgets
 - Account-level insights
+- More authentication options (SSO / social, etc.)
 
 ## Considering
 
@@ -48,3 +47,5 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 - Basic investment views
 - Budgeting app
 - 2FA
+- AI assistant
+- Investment portfolios
