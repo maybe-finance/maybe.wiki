@@ -6,12 +6,12 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 
 ## In Progress
 
-- Transaction rules engine
-- Design system update
+Prepping for public launch!  We're currently on a feature-lock and are only making bug fixes / improvements.
 
 ## Up next
 
 - User-specific views within Family
+- Goals / Life events for budgeting
 
 ## Planned
 
@@ -41,6 +41,8 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 
 *Note: the current app has far more features than listed below.  These are just a list of completed items since we started tracking the roadmap.*
 
+- Transaction rules engine
+- Design system update
 - Basic account flows
 - Transactions view
 - Tags, merchants, categories and subcategories
